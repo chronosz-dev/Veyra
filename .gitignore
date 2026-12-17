@@ -1,0 +1,15 @@
+.tools/
+target/
+Bakim/
+*.exe
+
+*.log
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+/Veyra-source*.zip
+/Readme.txt
+
+!/Veyra.exe
